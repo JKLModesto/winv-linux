@@ -5,7 +5,7 @@
 # winv-linux
 ### Experiência Nativa do Windows `Win + V` para Linux
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-blue.svg?style=flat-square)](https://github.com/JKLModesto/winv-linux/releases)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.2-blue.svg?style=flat-square)](https://github.com/JKLModesto/winv-linux/releases)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green.svg?style=flat-square)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8%2B-yellow.svg?style=flat-square)](https://www.python.org/)
 [![Status dos Testes](https://img.shields.io/badge/testes-31%20passando-brightgreen.svg?style=flat-square)]()
@@ -63,7 +63,7 @@ Baixe a versão mais recente em [Releases](https://github.com/JKLModesto/winv-li
 ./build_deb.sh
 
 # Instalação com resolução automática de dependências:
-sudo dpkg -i dist/winv-linux_1.0.0_all.deb
+sudo dpkg -i dist/winv-linux_1.0.2_all.deb
 sudo apt-get install -f   # Garante qualquer dependência pendente
 ```
 
